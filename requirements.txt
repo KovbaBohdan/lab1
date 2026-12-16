@@ -1,6 +1,11 @@
-pandas
+pandas<3
 scikit-learn
 joblib
 pytest
 pyyaml
 mlflow
+fastapi
+uvicorn
+pydantic
+pytest
+ruff
