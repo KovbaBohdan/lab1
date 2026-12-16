@@ -5,3 +5,6 @@ models/*.joblib
 .env
 mlflow.db
 mlruns/
+mlflow.db
+mlruns/
+mlartifacts/
